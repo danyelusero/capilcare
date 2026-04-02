@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1772710365254,
+      "tag": "0000_melodic_hannibal_king",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1772710509964,
+      "tag": "0001_rapid_marvex",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1772720926819,
+      "tag": "0002_powerful_susan_delgado",
+      "breakpoints": true
+    }
+  ]
+}
